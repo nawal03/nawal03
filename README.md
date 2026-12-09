@@ -4,8 +4,6 @@
 
 🏆 I'm an **ICPC World Finalist**, passionate about problem-solving and competitive programming.
 
-👩‍🏫 Currently, I'm working as a **Lecturer** at the **CSE Department, BRAC University**, where I teach and mentor future computer scientists.
-
 💻 I'm also interested in **web development**, and I enjoy exploring **new technologies and tools** to grow my skills.
 
 Let's connect via [mail](mailto:your.email@example.com) or [linkedin](https://www.linkedin.com/in/nawal03/).
